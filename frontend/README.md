@@ -193,3 +193,11 @@ make acceptance-test
 ## License
 
 The project is licensed under the MIT license.
+
+## Credits
+
+<img alt="Deutsches Zentrum für Luft- und Raumfahrt" src="https://github.com/kitconcept/volto-maintenance-banner/raw/main/dlr.svg" width="230px" />
+
+<img alt="Forschungszentrum Jülich" src="https://github.com/kitconcept/volto-maintenance-banner/raw/main/fz-juelich.svg" width="200px" />
+
+The development of this add-on has been kindly sponsored by [Forschungszentrum Jülich](https://fz-juelich.de) and the [German Aerospace Center (DLR)](https://dlr.de).
